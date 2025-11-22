@@ -95,7 +95,7 @@ fun GreetingImage(message: String, from: String, modifier: Modifier = Modifier){
             painter = image,
             contentDescription = null,
             contentScale = ContentScale.Crop,
-            //alpha = 0.9F, без - лучше
+            //alpha = 0.9F,
             modifier = Modifier.fillMaxSize()
         )
         GreetingText(
